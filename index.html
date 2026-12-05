@@ -191,26 +191,35 @@
         <span>פנייה פרטית (ללא תיווך), למגורים שקטים ללא עישון וללא בעלי חיים.</span>
       </label>
       <div class="actions">
-        <button type="submit" class="btn-primary">שליחת פרטים</button>
+        <button type="submit" id="submitBtn" class="btn-primary">שליחת פרטים</button>
+        <div id="formStatus" style="display:none;margin-top:12px;padding:12px 16px;border-radius:10px;background:#edf7ed;color:#1b5e20;font-weight:700;width:100%;"></div>
       </div>
       <p class="tiny-note">הפרטים נשלחים ישירות לבעל הדירה בלבד. פניות ממתווכים לא ייענו.</p>
     </form>
   </section>
 </div>
 <script>
-  document.getElementById('leadForm').addEventListener('submit', function(e) {
-    if (!this.action) {
-      e.preventDefault();
-      const fd = new FormData(this);
-      const body = [
-        'שם מלא: ' + (fd.get('name')||''),
-        'טלפון: ' + (fd.get('phone')||''),
-        'אימייל: ' + (fd.get('email')||''),
-        'הרכב מגורים ותעסוקה: ' + (fd.get('profile')||''),
-        'כמה מילים: ' + (fd.get('about')||'')
-      ].join('
-');
-      window.location.href = 'mailto:elad2109@gmail.com?subject=' + encodeURIComponent('פנייה להשכרת דירה — אזור המכבי / החשמונאים רמת גן') + '&body=' + encodeURIComponent(body);
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyqz9GYM7Z2qVgn_tk_3NM0rR9dWyuIGe11qIjM5IRb8HF4SpILf8belfvyxw25pW7n/exec";
+  document.getElementById('leadForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    const status = document.getElementById('formStatus');
+    btn.disabled = true;
+    btn.textContent = 'שולח...';
+    try {
+      const body = new URLSearchParams(new FormData(this));
+      await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body });
+      this.reset();
+      status.style.display = 'block';
+      status.textContent = 'תודה, הפרטים נשלחו בהצלחה. נחזור למתאימים לתיאום יום צפייה מרוכז.';
+    } catch (err) {
+      status.style.display = 'block';
+      status.style.background = '#fdecea';
+      status.style.color = '#8a1c1c';
+      status.textContent = 'אירעה שגיאה בשליחה. נסו שוב בעוד רגע.';
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'שליחת פרטים';
     }
   });
 </script>
