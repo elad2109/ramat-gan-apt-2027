@@ -175,67 +175,42 @@
 
   <section class="card" id="apply">
     <h2>מעוניינים בפרטים ותיאום ביקור?</h2>
-    <p style="color:var(--muted);margin-top:-8px;margin-bottom:18px;">הפנייה בכתב בלבד (ללא תיווך). מלאו פרטים קצרים ונחזור למתאימים לתיאום יום צפייה מרוכז.</p>
-    <form id="leadForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+    <p style="color:var(--muted);margin-top:-8px;margin-bottom:18px;">הפנייה בכתב בלבד (ללא תיווך). השאירו כמה פרטים קצרים ונחזור למתאימים לתיאום יום צפייה מרוכז.</p>
+    <form id="leadForm" action="" method="POST">
       <div class="grid-2">
         <label>שם מלא *<input type="text" name="name" required placeholder="ישראל ישראלי"></label>
-        <label>כתובת אימייל *<input type="email" name="email" required placeholder="name@example.com"></label>
         <label>טלפון לחזרה *<input type="tel" name="phone" required placeholder="050-0000000"></label>
-        <label>גיל *<input type="text" name="age" required placeholder="למשל: 32"></label>
-        <label>הרכב מגורים *
-          <select name="household" required>
-            <option value="">בחרו...</option>
-            <option>יחיד/ה</option>
-            <option>זוג</option>
-            <option>אחר</option>
-          </select>
-        </label>
-        <label>תעסוקה / מקום עבודה *<input type="text" name="occupation" required placeholder="תחום עיסוק / חברה"></label>
-        <label>איפה גרים כיום? *<input type="text" name="current_location" required placeholder="עיר / שכונה"></label>
-        <label>האם שכרתם דירה בעבר? *
-          <select name="prior_rent" required>
-            <option value="">בחרו...</option>
-            <option>כן</option>
-            <option>לא</option>
-          </select>
-        </label>
+        <label>כתובת אימייל *<input type="email" name="email" required placeholder="name@example.com"></label>
+        <label>הרכב מגורים ותעסוקה *<input type="text" name="profile" required placeholder="למשל: זוג בני 31, הייטק ועיצוב"></label>
       </div>
-      <label class="full">למה מחפשים דירה עכשיו ולכמה זמן? *
-        <textarea name="reason" rows="3" required placeholder="ספרו בכמה מילים על עצמכם, סיבת המעבר והתקופה הרצויה..."></textarea>
+      <label class="full">כמה מילים עליכם *
+        <textarea name="about" rows="3" required placeholder="מאיפה עוברים, האם שכרתם בעבר, ומתי מתאים לכם להיכנס..."></textarea>
       </label>
       <label class="checkbox-row">
         <input type="checkbox" name="confirm" required>
-        <span>אני מאשר/ת שאיני מתווך/ת, וכי הדירה מיועדת למגורים שקטים בלבד — ללא עישון (כולל מרפסת) וללא בעלי חיים.</span>
+        <span>פנייה פרטית (ללא תיווך), למגורים שקטים ללא עישון וללא בעלי חיים.</span>
       </label>
       <div class="actions">
-        <button type="submit" class="btn-primary">שליחת פרטים למייל</button>
-        <button type="button" class="btn-secondary" onclick="sendViaMailto()">פתיחה ישירה באפליקציית המייל</button>
+        <button type="submit" class="btn-primary">שליחת פרטים</button>
       </div>
       <p class="tiny-note">הפרטים נשלחים ישירות לבעל הדירה בלבד. פניות ממתווכים לא ייענו.</p>
     </form>
   </section>
 </div>
 <script>
-  function sendViaMailto() {
-    const f = document.getElementById('leadForm');
-    const fd = new FormData(f);
-    const body = [
-      'שם מלא: ' + (fd.get('name')||''),
-      'אימייל: ' + (fd.get('email')||''),
-      'טלפון: ' + (fd.get('phone')||''),
-      'גיל: ' + (fd.get('age')||''),
-      'הרכב מגורים: ' + (fd.get('household')||''),
-      'תעסוקה: ' + (fd.get('occupation')||''),
-      'מגורים כיום: ' + (fd.get('current_location')||''),
-      'ניסיון קודם בשכירות: ' + (fd.get('prior_rent')||''),
-      'סיבת המעבר ותקופה: ' + (fd.get('reason')||'')
-    ].join('\n');
-    window.location.href = 'mailto:elad2109@gmail.com?subject=' + encodeURIComponent('פנייה להשכרת דירה — אזור המכבי / החשמונאים רמת גן') + '&body=' + encodeURIComponent(body);
-  }
   document.getElementById('leadForm').addEventListener('submit', function(e) {
-    if (this.action.includes('YOUR_FORMSPREE_ID')) {
+    if (!this.action) {
       e.preventDefault();
-      sendViaMailto();
+      const fd = new FormData(this);
+      const body = [
+        'שם מלא: ' + (fd.get('name')||''),
+        'טלפון: ' + (fd.get('phone')||''),
+        'אימייל: ' + (fd.get('email')||''),
+        'הרכב מגורים ותעסוקה: ' + (fd.get('profile')||''),
+        'כמה מילים: ' + (fd.get('about')||'')
+      ].join('
+');
+      window.location.href = 'mailto:elad2109@gmail.com?subject=' + encodeURIComponent('פנייה להשכרת דירה — אזור המכבי / החשמונאים רמת גן') + '&body=' + encodeURIComponent(body);
     }
   });
 </script>
