@@ -3,30 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>להשכרה ללא תיווך — דירת 3 חדרים חדשה בעיצוב אדריכלי ברמת גן (אזור המכבי / החשמונאים)</title>
+<title>להשכרה ללא תיווך · דירת 3 חדרים חדשה בעיצוב אדריכלי ברמת גן</title>
 <style>
-  :root { --bg:#faf9f7; --card:#ffffff; --ink:#1f2421; --muted:#5c635e; --accent:#c85a17; --border:#e6e2dc; }
+  :root { --bg:#f8f6f2; --card:#ffffff; --ink:#1b1f1d; --muted:#5a625d; --accent:#c85a17; --accent-dark:#a64810; --border:#e6e1d8; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
-  .wrap { max-width:980px; margin:0 auto; padding:28px 18px 60px; }
-  header { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; margin-bottom:22px; }
-  .badge { display:inline-block; background:#fff1e6; color:var(--accent); font-weight:700; font-size:13px; padding:4px 12px; border-radius:999px; margin-bottom:10px; }
-  h1 { margin:0 0 8px; font-size:28px; line-height:1.25; }
-  .lead { margin:0 0 16px; color:var(--muted); font-size:16px; }
-  .pills { display:flex; flex-wrap:wrap; gap:8px; }
-  .pill { background:#f3f1ed; padding:6px 12px; border-radius:8px; font-size:14px; font-weight:500; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; margin-bottom:22px; }
-  h2 { margin:0 0 14px; font-size:20px; border-bottom:2px solid #f3f1ed; padding-bottom:8px; }
-  ul { margin:0; padding-right:20px; }
-  li { margin-bottom:8px; }
-  .notice { background:#fff8f3; border-right:4px solid var(--accent); padding:12px 16px; border-radius:8px; margin-top:14px; font-size:14px; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:980px; margin:0 auto; padding:24px 16px 64px; }
+  .hero { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px 28px; margin-bottom:20px; box-shadow:0 4px 20px rgba(0,0,0,.04); }
+  .top-row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+  .badge { display:inline-block; background:#fff0e5; color:var(--accent); font-weight:800; font-size:13px; padding:5px 14px; border-radius:999px; }
+  .cta-mini { background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:14px; padding:9px 18px; border-radius:10px; }
+  .cta-mini:hover { background:var(--accent-dark); }
+  h1 { margin:0 0 10px; font-size:32px; line-height:1.2; letter-spacing:-0.3px; }
+  .subtitle { margin:0 0 22px; color:var(--muted); font-size:17px; }
+  .kpi-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; }
+  .kpi { background:#faf8f4; border:1px solid var(--border); border-radius:12px; padding:12px 14px; }
+  .kpi .val { font-size:18px; font-weight:800; color:var(--ink); display:block; }
+  .kpi .lbl { font-size:12px; color:var(--muted); }
+  .feat-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; margin-bottom:20px; }
+  .feat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 22px; }
+  .feat h3 { margin:0 0 8px; font-size:17px; color:var(--accent); }
+  .feat p { margin:0; font-size:15px; color:var(--ink); }
+  .notice { background:#fff8f3; border:1px solid #f2d4be; border-right:5px solid var(--accent); padding:16px 20px; border-radius:12px; margin-bottom:20px; font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px; margin-bottom:20px; }
+  h2 { margin:0 0 16px; font-size:22px; }
   .gallery { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
-  .photo-card { margin:0; background:#fff; border:1px solid var(--border); border-radius:12px; overflow:hidden; break-inside:avoid; }
+  .photo-card { margin:0; background:#fff; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
   .photo-card.hero-img { grid-column:1 / -1; }
   .photo-card img { width:100%; height:260px; object-fit:cover; display:block; }
-  .photo-card.hero-img img { height:420px; }
-  figcaption { padding:8px 12px; font-size:13px; color:var(--muted); background:#fff; }
-  .album-link { display:inline-block; margin-top:14px; color:var(--accent); font-weight:700; text-decoration:none; }
+  .photo-card.hero-img img { height:440px; }
+  figcaption { padding:9px 12px; font-size:13px; color:var(--muted); font-weight:500; }
+  .album-link { display:inline-block; margin-top:16px; color:var(--accent); font-weight:800; text-decoration:none; font-size:15px; }
   .grid-2 { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
   label { display:flex; flex-direction:column; font-size:14px; font-weight:600; gap:6px; }
   input, select, textarea { font-family:inherit; font-size:14px; padding:10px 12px; border:1px solid #d4cfc7; border-radius:8px; background:#fff; }
@@ -34,67 +42,78 @@
   .checkbox-row { flex-direction:row; align-items:flex-start; gap:10px; margin-top:14px; font-weight:500; }
   .checkbox-row input { width:18px; height:18px; margin-top:2px; }
   .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
-  .btn-primary { background:var(--accent); color:#fff; border:none; padding:12px 22px; border-radius:10px; font-size:15px; font-weight:700; cursor:pointer; }
+  .btn-primary { background:var(--accent); color:#fff; border:none; padding:12px 24px; border-radius:10px; font-size:15px; font-weight:700; cursor:pointer; }
   .btn-secondary { background:#f3f1ed; color:var(--ink); border:1px solid var(--border); padding:12px 18px; border-radius:10px; font-size:14px; font-weight:600; cursor:pointer; }
   .tiny-note { font-size:12px; color:var(--muted); margin-top:10px; }
-  @media (max-width:680px) { .gallery, .grid-2 { grid-template-columns:1fr; } .photo-card.hero-img img { height:260px; } }
-  @media print { body { background:#fff; } .wrap { padding:0; max-width:100%; } .card, header { border:none; padding:12px 0; } .photo-card img { height:210px; } .photo-card.hero-img img { height:320px; } }
+  @media (max-width:720px) {
+    h1 { font-size:24px; }
+    .kpi-grid { grid-template-columns:repeat(2, 1fr); }
+    .feat-grid, .gallery, .grid-2 { grid-template-columns:1fr; }
+    .photo-card.hero-img img { height:260px; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <div class="badge">ללא תיווך · כניסה ב-1.2.2027</div>
-    <h1>דירת 3 חדרים חדשה בעיצוב אדריכלי ומרוהטת קומפלט · אזור המכבי פינת החשמונאים, רמת גן</h1>
-    <p class="lead">קומה 2 עם מעלית בבניין חדש ושקט · מרחק הליכה קצר לקו האדום של הרכבת הקלה ולמתחם הבורסה · חניה פרטית במכפיל חשמלי · חדר אופניים</p>
-    <div class="pills">
-      <span class="pill">3 חדרים (כולל ממ״ד)</span>
-      <span class="pill">חוזה לשנה (ללא התחייבות לאופציה)</span>
-      <span class="pill">קומה 2 עם מעלית</span>
-      <span class="pill">קרוב לקו האדום ולבורסה</span>
-      <span class="pill">מרוהטת ומאובזרת מלא</span>
-      <span class="pill">ללא עישון · ללא בעלי חיים</span>
+  <header class="hero">
+    <div class="top-row">
+      <span class="badge">ללא תיווך · כניסה ב־1.2.2027 · אזור המכבי פינת החשמונאים, רמת גן</span>
+      <a class="cta-mini" href="#apply">לתיאום ביקור והשארת פרטים ↓</a>
+    </div>
+    <h1>דירת 3 חדרים חדשה בעיצוב אדריכלי, עורפית ומרוהטת קומפלט</h1>
+    <p class="subtitle">רחוב חד־סטרי שקט · הליכה קצרה לקו האדום של הרכבת הקלה, לקניון ביאליק ולמתחם הבורסה</p>
+    <div class="kpi-grid">
+      <div class="kpi"><span class="val">82 + 4 מ״ר</span><span class="lbl">שטח דירה + מרפסת שמש</span></div>
+      <div class="kpi"><span class="val">קומה 2</span><span class="lbl">3 דירות בקומה · מעלית עד החניה</span></div>
+      <div class="kpi"><span class="val">דרום־מזרח</span><span class="lbl">עורפית, מוארת ושקטה</span></div>
+      <div class="kpi"><span class="val">חוזה לשנה</span><span class="lbl">1.2.2027–31.1.2028 (ללא אופציה)</span></div>
     </div>
   </header>
 
-  <section class="card">
-    <h2>על הדירה</h2>
-    <ul>
-      <li><strong>עיצוב ונגרות:</strong> דירה חדשה ומעוצבת אדריכלית עם נגרות מלאה בהתאמה אישית, פרקט עץ בכל הדירה, תריסים חשמליים ומזגן מיני מרכזי.</li>
-      <li><strong>חדרים:</strong> סלון מרווח ומואר, חדר שינה הורים (ממ״ד) עם מיטה וארונות קיר, וחדר שני מרוהט כחדר עבודה ואירוח (שולחן מתכוונן, מסך וספה נפתחת).</li>
-      <li><strong>מטבח מאובזר מלא:</strong> מקרר, תנור, אינדוקציה, מדיח כלים, מיקרוגל, טוחן אשפה, נינג׳ה ושולחן בר עם כיסאות.</li>
-      <li><strong>רחצה וכביסה:</strong> חדר רחצה מעוצב וארון כביסה עם מכונת כביסה ומייבש.</li>
-      <li><strong>מרפסת, חניה ובניין:</strong> מרפסת שמש נעימה עם צמחים ופינת ישיבה, מעלית, חדר אופניים בבניין וחניה פרטית מקורה במכפיל חשמלי (לרכב סטנדרטי).</li>
-      <li><strong>מיקום מרכזי ושקט:</strong> אזור רחוב המכבי פינת החשמונאים ברמת גן, במרחק הליכה קצר מהקו האדום של הרכבת הקלה וממתחם הבורסה (<a href="https://maps.google.com/?q=%D7%94%D7%9E%D7%9B%D7%91%D7%99+%D7%A4%D7%99%D7%A0%D7%AA+%D7%94%D7%97%D7%A9%D7%9E%D7%95%D7%A0%D7%90%D7%99%D7%9D+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">צפייה באזור בגוגל מפות</a>).</li>
-      <li><strong>עלויות שוטפות:</strong> ועד בית כ־550 ש״ח לחודש, ארנונה כ־1,100 ש״ח לחודשיים.</li>
-    </ul>
-    <div class="notice">
-      <strong>תנאים חשובים וסינון מראש:</strong>
-      מחפשים שוכר/ת או זוג שקטים ועובדים שישמרו על הפרקט, הנגרות והצמחים. הבניין שקט — ללא מסיבות, ללא עישון בכל חלקי הדירה (כולל מרפסת), וללא בעלי חיים. הדירה מושכרת עד 1.2.2027 ולכן הצפייה בה תתואם בימים מרוכזים ומסודרים מול השוכרים הקיימים. שכר הדירה ייסגר ישירות מול המתאימים. <strong>מתווכים — נא לא לפנות (פניות ממתווכים לא ייענו וייחסמו).</strong>
+  <section class="feat-grid">
+    <div class="feat">
+      <h3>עיצוב אדריכלי ומטבח מודרני</h3>
+      <p>דירה חדשה עם נגרות בהתאמה אישית, פרקט עץ מלא, תריסים חשמליים ומזגן מיני מרכזי. מטבח מודרני מאובזר קומפלט: אינדוקציה, תנור, מדיח, מקרר, טוחן אשפה, מיקרוגל, נינג׳ה ובר ישיבה.</p>
+    </div>
+    <div class="feat">
+      <h3>חדרים וריהוט מלא</h3>
+      <p>סלון מרווח, חדר הורים (ממ״ד) עם מיטה וארונות קיר, חדר עבודה ואירוח (שולחן מתכוונן, מסך וספה נפתחת), חדר רחצה מעוצב וארון כביסה עם מכונת כביסה ומייבש.</p>
+    </div>
+    <div class="feat">
+      <h3>מיקום, חניה ובניין</h3>
+      <p>מעלית ישירות עד החניה הפרטית המקורה (מכפיל חשמלי לרכב סטנדרטי) וחדר אופניים. דקות הליכה מהקו האדום, קניון ביאליק והבורסה (<a href="https://maps.google.com/?q=%D7%94%D7%9E%D7%9B%D7%91%D7%99+%D7%A4%D7%99%D7%A0%D7%AA+%D7%94%D7%97%D7%A9%D7%9E%D7%95%D7%A0%D7%90%D7%99%D7%9D+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">מפת האזור בגוגל מפות</a>).</p>
+    </div>
+    <div class="feat">
+      <h3>עלויות שוטפות ותיאום צפייה</h3>
+      <p>ועד בית כ־550 ש״ח לחודש, ארנונה כ־1,100 ש״ח לחודשיים. שכר הדירה ייסגר ישירות מול המתאימים. הדירה מושכרת עד 1.2.2027 ולכן הצפייה תתואם בימים מרוכזים מול השוכרים הקיימים.</p>
     </div>
   </section>
+
+  <div class="notice">
+    <strong>למי הדירה מתאימה:</strong> מחפשים שוכר/ת או זוג שקטים ועובדים שישמרו על הפרקט, הנגרות והצמחים. הבניין שקט — ללא מסיבות, ללא עישון (כולל מרפסת) וללא בעלי חיים. <strong>מתווכים — נא לא לפנות (פניות ממתווכים לא ייענו וייחסמו).</strong>
+  </div>
 
   <section class="card">
     <h2>תמונות נבחרות מהדירה</h2>
     <div class="gallery">
         <figure class="photo-card hero-img">
-          <img src="images/photo_34.jpg" alt="סלון, פינת אוכל ומטבח — מבט רחב" loading="lazy">
-          <figcaption>סלון, פינת אוכל ומטבח — מבט רחב</figcaption>
+          <img src="images/photo_34.jpg" alt="סלון, פינת אוכל ומטבח מודרני — מבט רחב" loading="lazy">
+          <figcaption>סלון, פינת אוכל ומטבח מודרני — מבט רחב</figcaption>
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_33.jpg" alt="סלון מרווח ומואר" loading="lazy">
-          <figcaption>סלון מרווח ומואר</figcaption>
+          <img src="images/photo_33.jpg" alt="סלון מרווח ומואר (דרום־מזרח)" loading="lazy">
+          <figcaption>סלון מרווח ומואר (דרום־מזרח)</figcaption>
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_38.jpg" alt="קיר טלוויזיה ונגרות פתוחה" loading="lazy">
-          <figcaption>קיר טלוויזיה ונגרות פתוחה</figcaption>
+          <img src="images/photo_38.jpg" alt="קיר טלוויזיה ונגרות בהתאמה אישית" loading="lazy">
+          <figcaption>קיר טלוויזיה ונגרות בהתאמה אישית</figcaption>
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_18.jpg" alt="מטבח מאובזר מלא ובר ישיבה" loading="lazy">
-          <figcaption>מטבח מאובזר מלא ובר ישיבה</figcaption>
+          <img src="images/photo_18.jpg" alt="מטבח מודרני מאובזר מלא ובר ישיבה" loading="lazy">
+          <figcaption>מטבח מודרני מאובזר מלא ובר ישיבה</figcaption>
         </figure>
 
         <figure class="photo-card">
@@ -103,18 +122,18 @@
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_04.jpg" alt="משטח עבודה, אינדוקציה ותנור" loading="lazy">
-          <figcaption>משטח עבודה, אינדוקציה ותנור</figcaption>
+          <img src="images/photo_04.jpg" alt="אינדוקציה, תנור ומשטח עבודה" loading="lazy">
+          <figcaption>אינדוקציה, תנור ומשטח עבודה</figcaption>
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_61.jpg" alt="חדר שינה הורים (ממ״ד) עם נגרות בהתאמה אישית" loading="lazy">
-          <figcaption>חדר שינה הורים (ממ״ד) עם נגרות בהתאמה אישית</figcaption>
+          <img src="images/photo_61.jpg" alt="חדר שינה הורים (ממ״ד) עם נגרות מלאה" loading="lazy">
+          <figcaption>חדר שינה הורים (ממ״ד) עם נגרות מלאה</figcaption>
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_63.jpg" alt="חדר שינה הורים — ארונות קיר ומראה" loading="lazy">
-          <figcaption>חדר שינה הורים — ארונות קיר ומראה</figcaption>
+          <img src="images/photo_63.jpg" alt="חדר הורים — ארונות קיר ומראה" loading="lazy">
+          <figcaption>חדר הורים — ארונות קיר ומראה</figcaption>
         </figure>
 
         <figure class="photo-card">
@@ -123,8 +142,8 @@
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_78.jpg" alt="חדר שני / חדר אירוח ועבודה" loading="lazy">
-          <figcaption>חדר שני / חדר אירוח ועבודה</figcaption>
+          <img src="images/photo_78.jpg" alt="חדר שני / אירוח ועבודה" loading="lazy">
+          <figcaption>חדר שני / אירוח ועבודה</figcaption>
         </figure>
 
         <figure class="photo-card">
@@ -143,83 +162,82 @@
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_82.jpg" alt="מרפסת שמש עם צמחים" loading="lazy">
-          <figcaption>מרפסת שמש עם צמחים</figcaption>
+          <img src="images/photo_82.jpg" alt="מרפסת שמש (4 מ״ר) עם צמחים" loading="lazy">
+          <figcaption>מרפסת שמש (4 מ״ר) עם צמחים</figcaption>
         </figure>
 
         <figure class="photo-card">
-          <img src="images/photo_01.jpg" alt="חניה פרטית מקורה במכפיל חשמלי" loading="lazy">
-          <figcaption>חניה פרטית מקורה במכפיל חשמלי</figcaption>
+          <img src="images/photo_01.jpg" alt="חניה פרטית מקורה במכפיל חשמלי (מעלית עד החניה)" loading="lazy">
+          <figcaption>חניה פרטית מקורה במכפיל חשמלי (מעלית עד החניה)</figcaption>
         </figure></div>
     <a class="album-link" href="https://photos.app.goo.gl/caGFErVxTeiCxnxK9" target="_blank" rel="noopener">לצפייה באלבום התמונות המלא (83 תמונות) ←</a>
   </section>
 
-  
-    <section class="card form-section" id="apply">
-      <h2>מעוניינים בפרטים ותיאום ביקור?</h2>
-      <p class="sub">הפנייה מתבצעת בכתב בלבד (ללא תיווך). מלאו מספר פרטים קצרים ונחזור למתאימים לתיאום יום צפייה מרוכז.</p>
-      <form id="leadForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
-        <div class="grid-2">
-          <label>שם מלא *<input type="text" name="name" required placeholder="ישראל ישראלי"></label>
-          <label>כתובת אימייל *<input type="email" name="email" required placeholder="name@example.com"></label>
-          <label>טלפון לחזרה *<input type="tel" name="phone" required placeholder="050-0000000"></label>
-          <label>גיל *<input type="text" name="age" required placeholder="למשל: 32"></label>
-          <label>הרכב מגורים *
-            <select name="household" required>
-              <option value="">בחרו...</option>
-              <option>יחיד/ה</option>
-              <option>זוג</option>
-              <option>אחר</option>
-            </select>
-          </label>
-          <label>תעסוקה / מקום עבודה *<input type="text" name="occupation" required placeholder="תחום עיסוק / חברה"></label>
-          <label>איפה גרים כיום? *<input type="text" name="current_location" required placeholder="עיר / שכונה"></label>
-          <label>האם שכרתם דירה בעבר? *
-            <select name="prior_rent" required>
-              <option value="">בחרו...</option>
-              <option>כן</option>
-              <option>לא</option>
-            </select>
-          </label>
-        </div>
-        <label class="full">למה מחפשים דירה עכשיו ולכמה זמן? *
-          <textarea name="reason" rows="3" required placeholder="ספרו בכמה מילים על עצמכם, סיבת המעבר והתקופה הרצויה..."></textarea>
+  <section class="card" id="apply">
+    <h2>מעוניינים בפרטים ותיאום ביקור?</h2>
+    <p style="color:var(--muted);margin-top:-8px;margin-bottom:18px;">הפנייה בכתב בלבד (ללא תיווך). מלאו פרטים קצרים ונחזור למתאימים לתיאום יום צפייה מרוכז.</p>
+    <form id="leadForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+      <div class="grid-2">
+        <label>שם מלא *<input type="text" name="name" required placeholder="ישראל ישראלי"></label>
+        <label>כתובת אימייל *<input type="email" name="email" required placeholder="name@example.com"></label>
+        <label>טלפון לחזרה *<input type="tel" name="phone" required placeholder="050-0000000"></label>
+        <label>גיל *<input type="text" name="age" required placeholder="למשל: 32"></label>
+        <label>הרכב מגורים *
+          <select name="household" required>
+            <option value="">בחרו...</option>
+            <option>יחיד/ה</option>
+            <option>זוג</option>
+            <option>אחר</option>
+          </select>
         </label>
-        <label class="checkbox-row">
-          <input type="checkbox" name="confirm" required>
-          <span>אני מאשר/ת שאיני מתווך/ת, וכי הדירה מיועדת למגורים שקטים בלבד — ללא עישון (כולל מרפסת) וללא בעלי חיים.</span>
+        <label>תעסוקה / מקום עבודה *<input type="text" name="occupation" required placeholder="תחום עיסוק / חברה"></label>
+        <label>איפה גרים כיום? *<input type="text" name="current_location" required placeholder="עיר / שכונה"></label>
+        <label>האם שכרתם דירה בעבר? *
+          <select name="prior_rent" required>
+            <option value="">בחרו...</option>
+            <option>כן</option>
+            <option>לא</option>
+          </select>
         </label>
-        <div class="actions">
-          <button type="submit" class="btn-primary">שליחת פרטים למייל</button>
-          <button type="button" class="btn-secondary" onclick="sendViaMailto()">פתיחה ישירה באפליקציית המייל</button>
-        </div>
-        <p class="tiny-note">הפרטים נשלחים ישירות לבעל הדירה בלבד. פניות ממתווכים לא ייענו.</p>
-      </form>
-    </section>
-    <script>
-      function sendViaMailto() {
-        const f = document.getElementById('leadForm');
-        const fd = new FormData(f);
-        const body = [
-          'שם מלא: ' + (fd.get('name')||''),
-          'אימייל: ' + (fd.get('email')||''),
-          'טלפון: ' + (fd.get('phone')||''),
-          'גיל: ' + (fd.get('age')||''),
-          'הרכב מגורים: ' + (fd.get('household')||''),
-          'תעסוקה: ' + (fd.get('occupation')||''),
-          'מגורים כיום: ' + (fd.get('current_location')||''),
-          'ניסיון קודם בשכירות: ' + (fd.get('prior_rent')||''),
-          'סיבת המעבר ותקופה: ' + (fd.get('reason')||'')
-        ].join('\n');
-        window.location.href = 'mailto:elad2109@gmail.com?subject=' + encodeURIComponent('פנייה להשכרת דירה — אזור המכבי / החשמונאים רמת גן') + '&body=' + encodeURIComponent(body);
-      }
-      document.getElementById('leadForm').addEventListener('submit', function(e) {
-        if (this.action.includes('YOUR_FORMSPREE_ID')) {
-          e.preventDefault();
-          sendViaMailto();
-        }
-      });
-    </script>
+      </div>
+      <label class="full">למה מחפשים דירה עכשיו ולכמה זמן? *
+        <textarea name="reason" rows="3" required placeholder="ספרו בכמה מילים על עצמכם, סיבת המעבר והתקופה הרצויה..."></textarea>
+      </label>
+      <label class="checkbox-row">
+        <input type="checkbox" name="confirm" required>
+        <span>אני מאשר/ת שאיני מתווך/ת, וכי הדירה מיועדת למגורים שקטים בלבד — ללא עישון (כולל מרפסת) וללא בעלי חיים.</span>
+      </label>
+      <div class="actions">
+        <button type="submit" class="btn-primary">שליחת פרטים למייל</button>
+        <button type="button" class="btn-secondary" onclick="sendViaMailto()">פתיחה ישירה באפליקציית המייל</button>
+      </div>
+      <p class="tiny-note">הפרטים נשלחים ישירות לבעל הדירה בלבד. פניות ממתווכים לא ייענו.</p>
+    </form>
+  </section>
 </div>
+<script>
+  function sendViaMailto() {
+    const f = document.getElementById('leadForm');
+    const fd = new FormData(f);
+    const body = [
+      'שם מלא: ' + (fd.get('name')||''),
+      'אימייל: ' + (fd.get('email')||''),
+      'טלפון: ' + (fd.get('phone')||''),
+      'גיל: ' + (fd.get('age')||''),
+      'הרכב מגורים: ' + (fd.get('household')||''),
+      'תעסוקה: ' + (fd.get('occupation')||''),
+      'מגורים כיום: ' + (fd.get('current_location')||''),
+      'ניסיון קודם בשכירות: ' + (fd.get('prior_rent')||''),
+      'סיבת המעבר ותקופה: ' + (fd.get('reason')||'')
+    ].join('\n');
+    window.location.href = 'mailto:elad2109@gmail.com?subject=' + encodeURIComponent('פנייה להשכרת דירה — אזור המכבי / החשמונאים רמת גן') + '&body=' + encodeURIComponent(body);
+  }
+  document.getElementById('leadForm').addEventListener('submit', function(e) {
+    if (this.action.includes('YOUR_FORMSPREE_ID')) {
+      e.preventDefault();
+      sendViaMailto();
+    }
+  });
+</script>
 </body>
 </html>
